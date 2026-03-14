@@ -1,0 +1,80 @@
+[
+    {
+        "id": 0,
+        "type": "move_place_to_finish",
+        "low": [
+            "move freestanding rack 12",
+            "place_to freestanding rack 12",
+            "finish floor 0"
+        ],
+        "high": "Your goal is to get the object to the pink freestanding rack."
+    },
+    {
+        "id": 1,
+        "type": "move_place_to_finish",
+        "low": [
+            "move bookcase 8",
+            "place_to bookcase 8",
+            "finish floor 0"
+        ],
+        "high": "Please proceed to the blue bookcase with the object."
+    },
+    {
+        "id": 2,
+        "type": "move_place_to_finish",
+        "low": [
+            "move dining table 2",
+            "place_to dining table 2",
+            "finish floor 0"
+        ],
+        "high": "Place the object on the black dining table."
+    },
+    {
+        "id": 3,
+        "type": "pick_place_to_finish",
+        "low": [
+            "pick book 43",
+            "place_to bookcase 8",
+            "finish floor 0"
+        ],
+        "high": "Pick up the red book and put it in the blue bookcase."
+    },
+    {
+        "id": 4,
+        "type": "open_revolute",
+        "low": [
+            "move storage cabinet 29",
+            "revolute_open storage cabinet 29"
+        ],
+        "high": "Open the white storage cabinet in the laundry room."
+    },
+    {
+        "id": 5,
+        "type": "move_place_to_finish",
+        "low": [
+            "move sofa 15",
+            "place_to sofa 15",
+            "finish floor 0"
+        ],
+        "high": "Bring the object to the orange sofa in the living room."
+    },
+    {
+        "id": 6,
+        "type": "open_longitudinal",
+        "low": [
+            "move coffee table 17",
+            "longitudinal_open coffee table 17"
+        ],
+        "high": "Open the drawer of the brown coffee table."
+    },
+    {
+        "id": 7,
+        "type": "move_place_to_finish",
+        "low": [
+            "move bed 19",
+            "place_to bed 19",
+            "finish floor 0"
+        ],
+        "high": "Take the object to the green bed in the bedroom."
+    }
+]
